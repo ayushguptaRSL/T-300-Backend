@@ -1,0 +1,16 @@
+{
+  "name": "t-300-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start_consumers": "node kitchenService.js & node inventoryService.js & node notificationService.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}
